@@ -2,3 +2,6 @@
 title = "Clearleaf Forest"
 authors = ["Clearleaf"]
 language = "en"
+[output.html]
+additional-js = ["palette.js"]
+
