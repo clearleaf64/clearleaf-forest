@@ -8,6 +8,7 @@ This is the site of CLEARLEAF. I use it to post stuff that I don't want to post 
 - [Bookmarks Depot](bookmarks.md)
 - [Also cool page](./image_test.md)
 - [Media recommendations](./recs/rec_home.md)
+	- [Music Albums](recs/music_albums.md)
 
 ```
        ^  ^  ^   ^      ___I_      ^  ^   ^  ^  ^   ^  ^
