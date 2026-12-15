@@ -1,3 +1,3 @@
 # Media Recommendations
 
-[Music Albums](./music albums.md)
+[Music Albums](./recs/music albums.md)
