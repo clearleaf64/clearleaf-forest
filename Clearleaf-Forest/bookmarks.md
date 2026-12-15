@@ -1,4 +1,4 @@
-
+# Bookmarks
 ## Search Engines
 [Marginalia](https://marginalia.nu/)  
 [Qwant](https://www.qwant.com)  
@@ -6,7 +6,7 @@
 [Kagi](https://kagi.com/)  
 
 
-# Bookmarks
+
 ## Music and Radio
 [SomaFM](https://somafm.com/)  
 [Night Plaza](https://plaza.one/)  

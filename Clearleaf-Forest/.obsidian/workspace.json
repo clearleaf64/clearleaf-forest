@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Bookmarks.md",
+                "file": "bookmarks.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bookmarks"
+              "title": "bookmarks"
             }
           }
         ]
@@ -190,19 +190,24 @@
   },
   "active": "59ecd764ba56e0b9",
   "lastOpenFiles": [
+    "Bookmarks.md",
+    "bookmarks.md",
+    "SUMMARY.md",
+    "godot_palette_generator.md",
+    "https:/github.com/clearleaf64/clearleaf-forest",
+    "https:/github.com/clearleaf64",
+    "https:/github.com",
+    "https:",
+    "my_games.md",
     "creepypedia.md",
     "home.md",
     "homebrew_retro_gaming.md",
     "image_test.md",
-    "my_games.md",
-    "SUMMARY.md",
     "unpub/secret_file.md",
     "recs/Untitled.md",
     "unpub",
     "recs/rec_home.md",
     "Untitled.base",
-    "Bookmarks.md",
-    "godot_palette_generator.md",
     "palette.js"
   ]
 }
