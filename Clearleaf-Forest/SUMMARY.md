@@ -17,4 +17,6 @@ ejm96 /|\/|\/|\ /|\   |[]| [] |   /|\/|\ /|\/|\/|\ /|\/|\
 ```
 
 ### Other links
-[Github repo of this site](https://github.com/clearleaf64/clearleaf-forest)
+Github Repo Of This Site:
+https://github.com/clearleaf64/clearleaf-forest
+Fork it for your own version of this site (should come with automation and everything.)

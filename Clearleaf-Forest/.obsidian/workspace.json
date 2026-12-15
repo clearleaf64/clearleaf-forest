@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "bookmarks.md",
+                "file": "SUMMARY.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "bookmarks"
+              "title": "SUMMARY"
             }
           }
         ]
@@ -190,9 +190,12 @@
   },
   "active": "59ecd764ba56e0b9",
   "lastOpenFiles": [
-    "Bookmarks.md",
+    "recs/rec_home.md",
+    "recs/Untitled 1.md",
     "bookmarks.md",
+    "img",
     "SUMMARY.md",
+    "Bookmarks.md",
     "godot_palette_generator.md",
     "https:/github.com/clearleaf64/clearleaf-forest",
     "https:/github.com/clearleaf64",
@@ -206,7 +209,6 @@
     "unpub/secret_file.md",
     "recs/Untitled.md",
     "unpub",
-    "recs/rec_home.md",
     "Untitled.base",
     "palette.js"
   ]
