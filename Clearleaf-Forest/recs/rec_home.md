@@ -1,3 +1,3 @@
 # Media Recommendations
 
-EVERYTHING SUCKS MUAHAHAHA
+[[Music Albums]]
