@@ -1,11 +1,10 @@
-# Bookmarks
-
-It's hard to find actual decent stuff on the internet.
 
 ## Search Engines
 [Marginalia](https://marginalia.nu/)  
 [Qwant](https://www.qwant.com)  
+[DuckDuckGo](https://duckduckgo.com/)
 [Kagi](https://kagi.com/)  
+
 
 
 ## Music and Radio
